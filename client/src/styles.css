@@ -1,0 +1,250 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #182039;
+  background: #eef2ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.12), transparent 24rem),
+    linear-gradient(145deg, #f8fafc, #eef2ff);
+}
+
+.translator-card {
+  width: min(980px, 100%);
+  padding: 34px;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 24px 65px rgba(71, 85, 105, 0.14);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  font-size: 25px;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.28);
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: #6366f1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.language-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.language-pill {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  font-weight: 700;
+}
+
+.language-pill:last-child {
+  border-color: #c7d2fe;
+  color: #4338ca;
+  background: #eef2ff;
+}
+
+.flag {
+  font-size: 20px;
+}
+
+.arrow {
+  color: #94a3b8;
+  font-size: 20px;
+}
+
+.text-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.text-panel {
+  min-width: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: white;
+}
+
+.text-panel:focus-within {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.12);
+}
+
+.text-panel label {
+  display: block;
+  padding: 12px 16px 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+textarea {
+  width: 100%;
+  height: 220px;
+  resize: vertical;
+  border: 0;
+  outline: 0;
+  padding: 8px 16px;
+  color: #1e293b;
+  background: transparent;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+textarea::placeholder {
+  color: #a3aec3;
+}
+
+.panel-footer {
+  min-height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px 6px 16px;
+  border-top: 1px solid #f1f5f9;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.text-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 7px 9px;
+  color: #4f46e5;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.text-button:hover:not(:disabled) {
+  background: #eef2ff;
+}
+
+.text-button:disabled {
+  color: #cbd5e1;
+  cursor: default;
+}
+
+.error {
+  margin-top: 12px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #b91c1c;
+  background: #fee2e2;
+  font-size: 14px;
+}
+
+.translate-button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.22);
+  cursor: pointer;
+  font-weight: 800;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.translate-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(79, 70, 229, 0.28);
+}
+
+.translate-button:disabled {
+  opacity: 0.58;
+  cursor: default;
+  box-shadow: none;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  margin-right: 7px;
+  vertical-align: -3px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 700ms linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 700px) {
+  .translator-card {
+    padding: 20px;
+  }
+
+  .text-grid {
+    grid-template-columns: 1fr;
+  }
+
+  textarea {
+    height: 170px;
+  }
+}
